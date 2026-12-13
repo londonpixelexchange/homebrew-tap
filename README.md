@@ -17,6 +17,6 @@ brew install londonpixelexchange/tap/gloam
 gloam https://ice1.somafm.com/groovesalad-128-mp3
 ```
 
-Python, NumPy, ffmpeg and the audio dependencies are installed automatically.
+Homebrew installs the precompiled Gloam executable with FFmpeg and PortAudio.
 
 [Gloam on GitHub](https://github.com/londonpixelexchange/gloam)
