@@ -1,32 +1,32 @@
 class Splsh < Formula
   desc "Surface Physics Lab in your SHell: a ripple tank in the terminal"
   homepage "https://github.com/londonpixelexchange/splsh"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     depends_on macos: :big_sur
 
     on_arm do
-      url "https://github.com/londonpixelexchange/splsh/releases/download/v0.1.0/splsh-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "f5605e2cb013ecb04e59c1c994c7ea1a6298a35b6d694b777f50a6119a08f498"
+      url "https://github.com/londonpixelexchange/splsh/releases/download/v0.1.1/splsh-v0.1.1-aarch64-apple-darwin.tar.gz"
+      sha256 "c9245ece5797592639bcd1d475054e9bbc817783dc3ab5a4dc8a4341926ad943"
     end
 
     on_intel do
-      url "https://github.com/londonpixelexchange/splsh/releases/download/v0.1.0/splsh-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "d05033badf4b8be6c10979a7b39861b88417ced1389f7fbf6aa8e3a2cd5f5673"
+      url "https://github.com/londonpixelexchange/splsh/releases/download/v0.1.1/splsh-v0.1.1-x86_64-apple-darwin.tar.gz"
+      sha256 "9fea8f05f6a18f0dcb7cf8ba4ac6cbeaf6f8620980863b786de39170c5f30678"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/londonpixelexchange/splsh/releases/download/v0.1.0/splsh-v0.1.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "4e5e0284e48cdc646b49b3267824fed0b0a8c8684a4d9411fc3c29831cdbc0f0"
+      url "https://github.com/londonpixelexchange/splsh/releases/download/v0.1.1/splsh-v0.1.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "958c16974234a267e0bd9bc884a57e5a7e27f890c1272d1d75e481a9da887757"
     end
 
     on_intel do
-      url "https://github.com/londonpixelexchange/splsh/releases/download/v0.1.0/splsh-v0.1.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "0ae007ad8026885af79595f96fd99af7e60c61147271ed6ebb21246d2bb4f4a2"
+      url "https://github.com/londonpixelexchange/splsh/releases/download/v0.1.1/splsh-v0.1.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "a170978c8a3c4e3bd01273f1df62eda3603a9ee182c7be5190293727c831ab0c"
     end
   end
 
