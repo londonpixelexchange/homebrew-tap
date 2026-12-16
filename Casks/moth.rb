@@ -1,8 +1,8 @@
 cask "moth" do
-  version "0.35.0"
-  sha256 "303b88d7384314210be7986adf0fa8c91839de3addd2b056eeadd26da6d494c6"
+  version "0.36.0"
+  sha256 "a2f942131fa863af1635279a4f0e69d7eeb9016a2532f851e0144c9a070fd7f8"
 
-  url "https://getmoth.dev/downloads/macos/Moth-#{version}-5b3607588843-arm64.dmg?source=homebrew"
+  url "https://getmoth.dev/downloads/macos/Moth-#{version}-da410813e8f3-arm64.dmg?source=homebrew"
   name "Moth"
   desc "Native macOS terminal emulator"
   homepage "https://getmoth.dev/"
